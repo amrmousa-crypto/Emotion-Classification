@@ -1,2 +1,2 @@
 # Emotion-Classification
-Classify text into emotions (joy, anger, sadness, and others)
+NLP Emotion Classification using Machine Learning and Deep Learning
